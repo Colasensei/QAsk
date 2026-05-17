@@ -1,0 +1,11 @@
+setup.py
+qask/__init__.py
+qask/__main__.py
+qask/cli.py
+qask/config.py
+qask/history.py
+qask/llm.py
+qask.egg-info/PKG-INFO
+qask.egg-info/SOURCES.txt
+qask.egg-info/dependency_links.txt
+qask.egg-info/top_level.txt
